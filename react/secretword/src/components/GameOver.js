@@ -1,7 +1,7 @@
 import "./GameOver.css";
 import gameOver from "../assets/gameOver/game-over.png";
 
-const GameOver = (gameOver) => {
+const GameOver = ({endGaming}) => {
 	return (
 		<div className="wrapper">
 			<div className="game-over">
@@ -11,7 +11,7 @@ const GameOver = (gameOver) => {
 				<p>A palavra era:</p>
 				<h2>PALAVRA</h2>
 
-				<button onClick={startGame} className="game-over__button">JOGAR NOVAMENTE</button>
+				<button onClick={endGaming} className="game-over__button">JOGAR NOVAMENTE</button>
 
 			</div>
 		</div>

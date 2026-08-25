@@ -9,26 +9,28 @@ import Game from "./components/Game";
 import GameOver from "./components/GameOver";
 
 function App() {
-	const [etapa, setEtapa] = useState("start");
+	const stages = [
+		{ id: 0, name: "start" },
+		{ id: 1, name: "game" },
+		{ id: 2, name: "end" },
+	];
 
-	const restartGame = () => {
-		setEtapa("start");
-	};
+	const [gameStage, setGameStage] = useState(stages[0].name);
 
 	const startGame = () => {
-		setEtapa("game");
+		setGameStage(stages[1].name);
 	};
-
-	const finishGame = () => {
-		setEtapa("gameOver");
+	const gameActual = () => {
+		setGameStage(stages[2].name);
 	};
-
+	const endGaming = () => {
+		setGameStage(stages[0].name);
+	};
 	return (
 		<>
-			{etapa === "start" && <StartScreen />}
-			{etapa === "game" && <Game />}
-
-			{etapa === "gameOver" && <GameOver />}
+			{gameStage == "start" && <StartScreen startGame={startGame} />}
+			{gameStage == "game" && <Game gameActual={gameActual} />}
+			{gameStage == "end" && <GameOver endGaming={endGaming} />}
 		</>
 	);
 

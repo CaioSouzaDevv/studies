@@ -1,6 +1,9 @@
 import "./StartScreen.css";
 import startScreenLogo from "../assets/startScreen/start-screen-logo.png";
 
+
+
+
 const StartScreen = ({ startGame }) => {
 	return (
 		<div className="start">
