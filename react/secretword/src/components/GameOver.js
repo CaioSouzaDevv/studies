@@ -12,7 +12,6 @@ const GameOver = ({endGaming}) => {
 				<h2>PALAVRA</h2>
 
 				<button onClick={endGaming} className="game-over__button">JOGAR NOVAMENTE</button>
-
 			</div>
 		</div>
 	);

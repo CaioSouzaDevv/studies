@@ -9,6 +9,7 @@ import Game from "./components/Game";
 import GameOver from "./components/GameOver";
 
 function App() {
+
 	const stages = [
 		{ id: 0, name: "start" },
 		{ id: 1, name: "game" },
@@ -19,6 +20,14 @@ function App() {
 
 	const startGame = () => {
 		setGameStage(stages[1].name);
+	const categories = Object.keys(wordsList);
+
+const randomCategoryIndex = Math.floor(
+	Math.random() * categories.length
+);
+
+
+console.log(randomCategory);
 	};
 	const gameActual = () => {
 		setGameStage(stages[2].name);

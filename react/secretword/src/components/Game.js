@@ -3,7 +3,8 @@ import trofeu from "../assets/game/trofeu.png";
 import coracao from "../assets/game/coracao.png";
 import lampada from "../assets/game/lampada.png";
 
-const Game = ({gameActual}) => {
+const Game = ({ gameActual }) => {
+
 	return (
 		<div className="wrapper">
 			<div className="game">
@@ -55,9 +56,7 @@ const Game = ({gameActual}) => {
 
 					<div className="tentativa__box">
 						<input className="tetativa__input" type="text" placeholder="Digite uma letra" />
-						<button className="adivinhe__button" onClick={gameActual}>
-							Finalizar
-						</button>
+						<button className="adivinhe__button">Tentativa</button>
 					</div>
 					<p className="tentativa__warning">Apenas uma letra por vez</p>
 				</div>
@@ -66,7 +65,10 @@ const Game = ({gameActual}) => {
 					<div className="utilizadas__box">
 						<h2>Letras já utilizadas</h2>
 						<p className="utilizadas__letter">A</p>
-					
+
+						<button className="adivinhe__button" onClick={gameActual}>
+							Finalizar
+						</button>
 					</div>
 				</div>
 			</div>
