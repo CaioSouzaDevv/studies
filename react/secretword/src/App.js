@@ -17,6 +17,10 @@ function App() {
 
 	const [gameStage, setGameStage] = useState(stages[0].name);
 
+	const [word, setWord] = useState ("");
+
+
+
 	const startGame = () => {
 		setGameStage(stages[1].name);
 		const categories = Object.keys(wordsList);
@@ -25,7 +29,13 @@ function App() {
 
 		const randomCategory = categories[randomCategoryIndex];
 
-		console.log(randomCategory);
+		const words = wordsList[randomCategory];
+
+		const randomWordIndex = Math.floor(Math.random() * words.length);
+
+		setWord(words[randomWordIndex]);
+
+	
 	};
 	const gameActual = () => {
 		setGameStage(stages[2].name);
