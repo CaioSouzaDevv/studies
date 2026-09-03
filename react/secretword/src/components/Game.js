@@ -3,7 +3,19 @@ import trofeu from "../assets/game/trofeu.png";
 import coracao from "../assets/game/coracao.png";
 import lampada from "../assets/game/lampada.png";
 
-const Game = ({ gameActual }) => {
+const Game = ({ finishGame, word }) => {
+
+			const letters = word.split("");
+
+const letter = letters.map((l) => {
+	return (
+		<span className="adivinhe__letter">
+			{l}
+		</span>
+	);
+});
+
+		console.log(letter);
 
 	return (
 		<div className="wrapper">
@@ -15,7 +27,7 @@ const Game = ({ gameActual }) => {
 							<p>Pontos</p>
 							<p>1250</p>
 						</div>
-					</div>
+					</div>	
 
 					<div>
 						<h1>SECRET WORLD</h1>
@@ -46,8 +58,7 @@ const Game = ({ gameActual }) => {
 					<h2>Adivinhe a Palavra</h2>
 
 					<div className="adivinhe__box">
-						<span className="adivinhe__letter">A</span>
-						<span className="adivinhe__letter">A</span>
+						{letter}
 					</div>
 				</div>
 
@@ -66,7 +77,7 @@ const Game = ({ gameActual }) => {
 						<h2>Letras já utilizadas</h2>
 						<p className="utilizadas__letter">A</p>
 
-						<button className="adivinhe__button" onClick={gameActual}>
+						<button className="adivinhe__button" onClick={finishGame}>
 							Finalizar
 						</button>
 					</div>

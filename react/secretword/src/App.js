@@ -17,9 +17,7 @@ function App() {
 
 	const [gameStage, setGameStage] = useState(stages[0].name);
 
-	const [word, setWord] = useState ("");
-
-
+	const [word, setWord] = useState("");
 
 	const startGame = () => {
 		setGameStage(stages[1].name);
@@ -34,19 +32,19 @@ function App() {
 		const randomWordIndex = Math.floor(Math.random() * words.length);
 
 		setWord(words[randomWordIndex]);
-
-	
 	};
-	const gameActual = () => {
+	const finishGame = () => {
 		setGameStage(stages[2].name);
+
 	};
 	const endGaming = () => {
 		setGameStage(stages[0].name);
 	};
+
 	return (
 		<>
 			{gameStage == "start" && <StartScreen startGame={startGame} />}
-			{gameStage == "game" && <Game gameActual={gameActual} />}
+			{gameStage == "game" && <Game finishGame={finishGame} word={word} />}
 			{gameStage == "end" && <GameOver endGaming={endGaming} />}
 		</>
 	);
