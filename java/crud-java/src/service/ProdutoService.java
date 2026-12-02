@@ -1,5 +1,9 @@
+package src.service;
 import java.util.ArrayList;
 import java.util.List;
+
+import src.model.Produto;
+import src.repository.ProdutoRepository;
 
 public class ProdutoService {
 

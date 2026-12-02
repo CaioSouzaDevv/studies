@@ -1,3 +1,4 @@
+package src.model;
 
 public class Produto {
     private int id;
@@ -37,7 +38,7 @@ public class Produto {
         this.quantidade = quantidade;
     }
 
-    Produto(int id, String nome, double preco, int quantidade) {
+    public Produto(int id, String nome, double preco, int quantidade) {
         this.id = id;
         this.nome = nome;
         this.preco = preco;

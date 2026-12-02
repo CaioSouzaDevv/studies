@@ -1,5 +1,8 @@
+package src.repository;
 import java.util.ArrayList;
 import java.util.List;
+
+import src.model.Produto;
 
 public class ProdutoRepository {
     List<Produto> listaProdutos = new ArrayList<>();

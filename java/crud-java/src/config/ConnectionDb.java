@@ -1,3 +1,4 @@
+package src.config;
 import java.sql.Connection;
 import java.sql.DriverManager;
 
@@ -9,18 +10,18 @@ public class ConnectionDb {
 
     private String url = "jdbc:postgresql://host/banco?sslmode=require&channelBinding=require";
 
-    try
-    {
+public void conectar() {
+    try {
         conexao = DriverManager.getConnection(url, user, password);
         System.out.println("Conexão estabelecida com sucesso");
 
-    }catch(
-    Exception e)
-    {
+    } catch (Exception e) {
         System.out.println("Erro ao conectar: " + e.getMessage());
     }
+}
 
 }
+
 
 // Banco:
 // jdbc:postgresql://ep-twilight-bush-acrhyhm3-pooler.sa-east-1.aws.neon.tech/neondb?user=neondb_owner&password=npg_EvOxly18PgId&sslmode=require&channelBinding=require

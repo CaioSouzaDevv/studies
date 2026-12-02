@@ -1,4 +1,8 @@
+package src;
 import java.util.Scanner;
+
+import src.model.Produto;
+import src.service.ProdutoService;
 
 public class Main {
     public static void main(String[] args) {
